@@ -29,8 +29,6 @@
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![KiCad](https://img.shields.io/badge/KiCad-314CB6?style=for-the-badge&logo=kicad&logoColor=white)
-![Fusion 360](https://img.shields.io/badge/Fusion%20360-FF6D00?style=for-the-badge&logo=autodesk&logoColor=white)
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-D42E00?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
@@ -54,18 +52,6 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=CalSput-cc&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 
 </div>
-
----
-
-## 🚀 Featured Projects
-
-<!-- 把下面的链接换成你自己的仓库 -->
-
-| 项目 | 简介 |
-| :--- | :--- |
-| [**project-name-1**](https://github.com/CalSput-cc/project-name-1) | 一句话介绍这个机械 / 电子小项目 |
-| [**project-name-2**](https://github.com/CalSput-cc/project-name-2) | 一句话介绍这个项目 |
-| [**project-name-3**](https://github.com/CalSput-cc/project-name-3) | 一句话介绍这个项目 |
 
 ---
 
