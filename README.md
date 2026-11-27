@@ -29,6 +29,7 @@
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![嘉立创EDA](https://img.shields.io/badge/%E5%98%89%E7%AB%8B%E5%88%9BEDA-1b8c4e?style=for-the-badge&logo=easyeda&logoColor=white)
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-D42E00?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
