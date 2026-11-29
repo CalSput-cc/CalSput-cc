@@ -15,7 +15,7 @@
 - ⚙️ 喜欢 **机械结构设计** — 结构设计、3D 打印、CAD 建模
 - ⚡ 喜欢 **电子与嵌入式** — 单片机、Linux、PCB
 - 💬 聊聊：机械设计、电子制作、开源硬件
-- 📫 联系我：`notfound7186@outlook.com`
+- 📫 联系我：`calsputaiki@gmail.com`
 
 ---
 
