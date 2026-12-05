@@ -12,8 +12,8 @@
 
 ## 🧑‍🔧 About Me
 
-- ⚙️ 喜欢 **机械结构设计** — 结构设计、3D 打印、CAD 建模
-- ⚡ 喜欢 **电子与嵌入式** — 单片机、Linux、PCB
+- ⚙️ **机械结构设计** — 结构设计、3D 打印、CAD 建模
+- ⚡ **电子与嵌入式** — 单片机、Linux、PCB
 - 💬 聊聊：机械设计、电子制作、开源硬件
 - 📫 联系我：`calsputaiki@gmail.com`
 
@@ -56,6 +56,6 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=CalSput-cc&style=for-the-badge&color=2F81F7)
 
-*“理想至上，向死而生。”*
+*“一起来改变这世界吧！”*
 
 </div>
